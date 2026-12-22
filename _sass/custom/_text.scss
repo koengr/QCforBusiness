@@ -69,6 +69,19 @@ body {
 	overflow-y: hidden;
 }
 
+// Code blocks (such as the BibTeX on the About page): the theme's tighter line spacing (1.4),
+// instead of the reading text's 1.65. The block itself gets the font and size of the code
+// (the theme's 0.75em), otherwise its own larger serif lines would still set the spacing.
+.main-content pre {
+	font-family: $mono-font-family;
+	font-size: 0.75em;
+	line-height: $body-line-height;
+
+	code {
+		font-size: 1em;
+	}
+}
+
 // The theme's h4 is small and uppercase; make it a regular heading
 h4 {
 	text-transform: none;
