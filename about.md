@@ -97,6 +97,12 @@ Do you prefer a printed version? A paperback will be released soon!
 
 ## About the author
 
-<img src="https://www.uva.nl/binaries/_ht_1728037267798/content/documents/personalpages/g/r/k.l.groenland/k.l.groenland" alt="Koen Groenland on IntroToQuantum.org" style="width:200px; border-radius:15px; margin-top:40px">
+<img src="/site-img/author-koen-groenland.jpg" alt="Koen Groenland on IntroToQuantum.org" style="width:200px; border-radius:15px; margin-top:40px">
 
 Koen Groenland is a theoretical physicist with a PhD in the near-term applications of quantum computers. He works as an innovation officer at the University of Amsterdam, where he is responsible for setting up research collaborations and developing lifelong learning education for professionals. He is one of the driving forces behind Quantum.Amsterdam, the innovation hub that drives the commercialisation of quantum technologies around the Dutch capital.
+
+## Licence
+
+<a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" rel="license"><img src="/site-img/cc-by-nc-nd.svg" alt="Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 licence (CC BY-NC-ND 4.0)" style="width:88px; margin-top:1em"></a>
+
+Unless stated otherwise, the texts on this website are licensed under a [Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International licence](https://creativecommons.org/licenses/by-nc-nd/4.0/) (CC BY-NC-ND 4.0). You may share them for non-commercial purposes, with attribution and without changes.
