@@ -64,3 +64,10 @@ $qc-wide-screen: 1270px;
 	border-radius: 4px;
 	padding: 0.8rem;
 }
+
+// White rounded box around images and displayed formulas (same corners as "At a glance").
+@mixin white-box {
+	background: white;
+	border: 1px solid $qc-line;
+	border-radius: 14px;
+}

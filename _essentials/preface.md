@@ -10,7 +10,7 @@ date: 2025-02-04
 
 ---
 
-<img src="/img/preface/conference-silhouettes.webp" alt="What you’ll hear at a business-oriented quantum computing conference" style="width:100%">
+<img class="no-box" src="/img/preface/conference-silhouettes.webp" alt="What you’ll hear at a business-oriented quantum computing conference" style="width:100%">
 
 *‘Quantum computing will change everything’, the man in front of me said. Standing tall and confident, he took another sip of his drink before continuing, ‘It will be the biggest revolution since the invention of the transistor. Imagine a world where we can cure any disease with personalised medicine. A world where new energy sources will free us from our dependence on fossil fuels. Not to mention that…’.*
 

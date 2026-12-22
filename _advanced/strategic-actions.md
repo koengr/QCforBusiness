@@ -145,7 +145,7 @@ Authorities seem to agree that the following initial steps should be taken urgen
 
 - Create a migration plan. This is a more complex step, which should at least prioritise which assets must be migrated first and indicate whether the migration of all urgent systems can be realistically achieved in time, before the arrival of cryptographically relevant quantum computers.
 
-<img src="/img/strategic-actions/pqc-migration-handbook-original.webp" alt="The PQC migration handbook" style="height:2.2in">
+<img class="no-box" src="/img/strategic-actions/pqc-migration-handbook-original.webp" alt="The PQC migration handbook" style="height:2.2in">
 
 For more details, we recommend following the [*PQC Migration Handbook*](https://english.aivd.nl/publications/publications/2023/04/04/the-pqc-migration-handbook), a free guide written by the Dutch secret service AIVD and research organisations CWI and TNO. Security authorities in other countries have made similar guidance available.
 

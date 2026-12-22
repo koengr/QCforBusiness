@@ -128,7 +128,7 @@ So, there you have it: four surprising phenomena you may hear frequently in quan
 
 Most large-scale computing today happens in data centres, where we don’t care much about the specifics of the devices that do our calculations. We also expect that future quantum computers will mostly be tucked away in the ‘cloud’, making their appearance and inner workings largely irrelevant to most users. However, for this optional chapter, we can take the opportunity to view what today’s cutting-edge hardware looks like. There are many different ways to build a quantum computer, each based on distinct physical systems and principles. Here, we describe the example of so-called superconducting qubits, a relatively mature platform used by companies like IBM, Google, and Rigetti and several academic institutes. Research institute [QuTech](https://qutech.nl/) in Delft, the Netherlands, was kind enough to provide photos that allow us to look inside their labs. We will see that only a tiny part of the computer is actually ‘quantum’, whereas most of the machine consists of classical machinery that’s required to keep the computer working.
 
-<img src="/img/quantum/QuTech-chip.webp  " alt="A quantum computing chip.  " style="width:100%  ">
+<img class="no-box" src="/img/quantum/QuTech-chip.webp  " alt="A quantum computing chip.  " style="width:100%  ">
 
 {: .caption }  
 A quantum chip. Photo credits: [Marc Blommaert](https://mb-f.nl/) for QuTech.
@@ -137,7 +137,7 @@ The real quantum magic happens on a chip, not unlike the computer chips used in 
 
 The temperature constraint is why the quantum chip is placed in a massive dilution refrigerator, a cylinder of about half a metre in diameter and over a metre tall, which specialises in keeping the quantum chip cool. In the future, larger quantum computers may need even bigger fridges or combine several of these close together. Deeper parts of the fridge have increasingly low temperatures, allowing us to cool in stages. An example could be to cool a first environment to 35 Kelvin (-283 °Celsius or -396.7 °Fahrenheit), followed by subsequent stages to ~3K, 900mK, 100mK, until the final stage of ~10mK is reached.
 
-<img src="/img/quantum/QuTech-chandelier.webp  " alt="A dilution fridge as used for superconducting quantum computers.  " style="width:7in  ">
+<img class="no-box" src="/img/quantum/QuTech-chandelier.webp  " alt="A dilution fridge as used for superconducting quantum computers.  " style="width:7in  ">
 
 {: .caption }  
 The interior of a dilution fridge, as used for superconducting quantum computers. Photo credits: Marc Blommaert for QuTech.
@@ -146,7 +146,7 @@ Engineers typically suspend the fridge on the ceiling so that the higher tempera
 
 To make the qubits do something useful, like executing a quantum gate or performing a measurement, we need to send signals into the chip. Just like with classical computers, a ‘signal’ is a voltage difference between two or more wires. Some voltages remain constant over time, others oscillate at microwave frequencies. Having a larger number of wires can lead to more precise quantum gates, but extensive wiring also leads to two fundamental challenges. Firstly, we currently need around 2–4 wires to control a single qubit, which is problematic when we scale to millions of qubits – it’s impossible to connect that many wires to a tiny chip. We’ll need to find multiplexing solutions, where a single wire can serve multiple qubits at once. Secondly, wires connect the ultracold chip to other hardware that sits at room temperature, forming a channel for heat and noise to enter. The dilution fridge circumvents this by incrementally cooling and damping the signals as they travel through the different layers of the fridge, but it can only handle so many cables.
 
-<img src="/img/quantum/QuTech-controls.webp  " alt="Quantum control electronics  " style="width:100%  ">
+<img class="no-box" src="/img/quantum/QuTech-controls.webp  " alt="Quantum control electronics  " style="width:100%  ">
 
 {: .caption }  
 A stack of classical control electronics used to generate and measure electronic signals. Photo credits: Marc Blommaert for QuTech.

@@ -54,10 +54,17 @@ body {
 	}
 }
 
-// Formulas (MathJax) that are wider than the screen scroll sideways in their own area,
-// instead of making the whole page wider (which leaves a gap at the right edge on phones).
-mjx-container[display="true"] {
+// Displayed formulas (MathJax, on a line of their own) sit in the same white box as images.
+// Formulas inside a sentence are left alone.
+// Wide formulas scroll sideways inside the box, instead of making the whole page wider
+// (which leaves a gap at the right edge on phones).
+// The selector repeats MathJax's own [jax][display] attributes so it outranks MathJax's margin.
+.main-content mjx-container[jax="CHTML"][display="true"] {
+	@include white-box;
+	box-sizing: border-box;
 	max-width: 100%;
+	margin: 1.5em 0;
+	padding: 1.25rem 1.5rem;
 	overflow-x: auto;
 	overflow-y: hidden;
 }
@@ -81,12 +88,15 @@ img {
 
 // Images sit in a white rounded box (the <p> around them), the same shape as "At a glance".
 // Less space below the box when a caption follows.
+// Photos that fill their own frame go without the box: add class="no-box" to the <img>,
+// e.g. <img src="..." alt="..." class="no-box">. They keep the same space above and below.
 .main-content p:has(> img) {
 	margin: 2em 0;
+}
+
+.main-content p:has(> img:not(.no-box)) {
+	@include white-box;
 	padding: 1.75rem 1.5rem 1.25rem;
-	background: white;
-	border: 1px solid $qc-line;
-	border-radius: 14px;
 }
 
 .main-content p:has(+ .caption) {
