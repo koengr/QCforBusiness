@@ -3,6 +3,7 @@ layout: default
 title: "6. Applications in chemistry and material science"
 nav_order: 1
 date: 2025-02-04
+reading_time: 17  # minutes
 ---
  
  
@@ -12,7 +13,7 @@ date: 2025-02-04
 {: .no_toc }
 
 
-{% include reading-info.html minutes=17 %}
+{% include reading-info.html %}
 
 ### Contents
 {: .no_toc }

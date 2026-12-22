@@ -3,6 +3,7 @@ layout: default
 title: "11. Error correction"
 nav_order: 2
 date: 2025-02-07
+reading_time: 17  # minutes
 ---
  
  
@@ -12,7 +13,7 @@ date: 2025-02-07
 {: .no_toc }
 
 
-{% include reading-info.html minutes=17 %}
+{% include reading-info.html %}
 
 ### Contents
 {: .no_toc }

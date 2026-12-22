@@ -3,6 +3,8 @@ layout: default
 title: "5. Four myths about quantum computing"
 nav_order: 6
 date: 2025-02-07
+reading_time: 10  # minutes
+summary: "Four misconceptions you should absolutely avoid."  # one sentence, shown in the overview in the preface
 ---
  
  
@@ -12,7 +14,7 @@ date: 2025-02-07
 {: .no_toc }
 
 
-{% include reading-info.html minutes=10 %}
+{% include reading-info.html %}
 
 ### Contents
 {: .no_toc }

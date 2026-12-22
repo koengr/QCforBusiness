@@ -3,6 +3,7 @@ layout: default
 title: "9. Optimization and AI: What are companies doing today?"
 nav_order: 4
 date: 2026-12-22
+reading_time: 20  # minutes
 ---
  
  
@@ -12,7 +13,7 @@ date: 2026-12-22
 {: .no_toc }
 
 
-{% include reading-info.html minutes=20 %}
+{% include reading-info.html %}
 
 ### Contents
 {: .no_toc }

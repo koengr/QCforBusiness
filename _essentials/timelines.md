@@ -3,6 +3,8 @@ layout: default
 title: "4. The timelines: when can we expect useful quantum computers?"
 nav_order: 5
 date: 2025-02-07
+reading_time: 24  # minutes
+summary: "How many qubits the first useful applications need, and how long we'll have to wait for them."  # one sentence, shown in the overview in the preface
 ---
  
  
@@ -12,7 +14,7 @@ date: 2025-02-07
 {: .no_toc }
 
 
-{% include reading-info.html minutes=24 %}
+{% include reading-info.html %}
 
 ### Contents
 {: .no_toc }

@@ -3,6 +3,7 @@ layout: default
 title: "8. Applications of quantum networks"
 nav_order: 3
 date: 2025-02-07
+reading_time: 9  # minutes
 ---
  
  
@@ -12,7 +13,7 @@ date: 2025-02-07
 {: .no_toc }
 
 
-{% include reading-info.html minutes=9 %}
+{% include reading-info.html %}
 
 ### Contents
 {: .no_toc }

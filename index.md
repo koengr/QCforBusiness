@@ -19,7 +19,7 @@ nav_exclude: true
 
 ## Quantum computing, without the hype
 
-*Introduction to Quantum Computing for Business* contains everything you should know about quantum technologies, without going into tedious technical details.
+Everything you should know about quantum technologies, without going into tedious technical details.
 {: .home-lead }
 
 <div class="home-buttons">
@@ -43,7 +43,7 @@ nav_exclude: true
 
 As the first generation of quantum computers is on the horizon, understanding their impact is more important than ever. Luckily, you don’t need a physics degree to understand their functionality – just like you don’t need to know how a transistor works to thrive in conventional IT.
 
-The book answers questions such as:
+**Introduction to Quantum Computing for Business** answers questions such as:
 
 - What is a quantum computer or a quantum network, and what are their [applications]({% link _essentials/applications-overview.md %})?
 - In [what year]({% link _essentials/timelines.md %}) will we have large-scale quantum computers?
@@ -51,7 +51,7 @@ The book answers questions such as:
 - What is the status of today’s [hardware]({% link _advanced/hardware.md %})?
 - What [strategic actions]({% link _advanced/strategic-actions.md %}) should organisations take?
 
-Based on a decade of experience at research institute QuSoft in Amsterdam and reviewed by leading quantum researchers, this book doesn’t cut corners. Dr Koen Groenland presents the state of the art from a gentle, business-friendly perspective, giving you the knowledge to join cutting-edge discussions and make strategic decisions.
+Based on a decade of experience at research institute QuSoft, Dr Koen Groenland presents the state of the art from an accessible, business-friendly perspective. The book cuts through marketing claims and is brutally honest about what 'quantum' can and cannot do, reviewed by leading quantum researchers. Readers are equiped with the right knowledge to join contemporary discussions and to make strategic business decisions.
 
 <!-- Same buttons as at the end of each chapter (styles: .chapter-nav in _chapter.scss) -->
 <nav class="chapter-nav home-nav" aria-label="About the book and start reading">

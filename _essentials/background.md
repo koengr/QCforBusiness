@@ -3,6 +3,8 @@ layout: default
 title: "2. The background: why are we so enthusiastic about quantum?"
 nav_order: 3
 date: 2025-02-04
+reading_time: 13  # minutes
+summary: "What quantum technology is, and where a quantum computer’s speed advantage really comes from."  # one sentence, shown in the overview in the preface
 ---
  
  
@@ -12,7 +14,7 @@ date: 2025-02-04
 {: .no_toc }
 
 
-{% include reading-info.html minutes=13 %}
+{% include reading-info.html %}
 
 ### Contents
 {: .no_toc }

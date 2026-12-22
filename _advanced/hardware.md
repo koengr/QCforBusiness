@@ -3,6 +3,7 @@ layout: default
 title: "10. Quantum hardware"
 nav_order: 1
 date: 2025-02-07
+reading_time: 7  # minutes
 ---
  
  
@@ -12,7 +13,7 @@ date: 2025-02-07
 {: .no_toc }
 
 
-{% include reading-info.html minutes=7 %}
+{% include reading-info.html %}
 
 ### Contents
 {: .no_toc }

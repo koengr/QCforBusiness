@@ -3,6 +3,8 @@ layout: default
 title: "1. An introduction to the quantum world"
 nav_order: 2
 date: 2025-02-07
+reading_time: 20  # minutes
+summary: "Builds intuition for the unique properties of quantum physics."  # one sentence, shown in the overview in the preface
 ---
  
  
@@ -12,7 +14,7 @@ date: 2025-02-07
 {: .no_toc }
 
 
-{% include reading-info.html minutes=20 %}
+{% include reading-info.html %}
 
 ### Contents
 {: .no_toc }

@@ -3,6 +3,7 @@ layout: default
 title: "7. The impact on cybersecurity"
 nav_order: 2
 date: 2025-02-07
+reading_time: 14  # minutes
 ---
  
  
@@ -12,7 +13,7 @@ date: 2025-02-07
 {: .no_toc }
 
 
-{% include reading-info.html minutes=14 %}
+{% include reading-info.html %}
 
 ### Contents
 {: .no_toc }

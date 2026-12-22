@@ -3,6 +3,8 @@ layout: default
 title: "3. The applications: what problems will we solve?"
 nav_order: 4
 date: 2025-02-07
+reading_time: 28  # minutes
+summary: "The four main application areas, and why finding a real ‘killer application’ is harder than it sounds."  # one sentence, shown in the overview in the preface
 ---
  
  
@@ -12,7 +14,7 @@ date: 2025-02-07
 {: .no_toc }
 
 
-{% include reading-info.html minutes=28 %}
+{% include reading-info.html %}
 
 ### Contents
 {: .no_toc }

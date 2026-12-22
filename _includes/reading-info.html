@@ -1,10 +1,10 @@
 {%- comment -%}
   Reading time and date of the last update, below a chapter title.
-  Usage: {% include reading-info.html minutes=20 %}
-  The date is the page's date: in the front matter.
+  Usage: {% include reading-info.html %}
+  Both come from the page's front matter: reading_time (in minutes) and date.
 {%- endcomment -%}
 <p class="reading-info">
-  <span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>{{ include.minutes }} min read</span>
+  <span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>{{ page.reading_time }} min read</span>
   {%- if page.date %}
   <span>Updated <time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: "%-d %B %Y" }}</time></span>
   {%- endif %}

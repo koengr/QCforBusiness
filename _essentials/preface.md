@@ -8,9 +8,12 @@ date: 2025-02-04
  
 # Preface: Why this book?
 
----
 
-<img class="no-box" src="/img/preface/conference-silhouettes.webp" alt="What you’ll hear at a business-oriented quantum computing conference" style="width:100%">
+<!-- 
+<img class="no-box" src="/img/preface/conference-silhouettes.webp" alt="What you’ll hear at a business-oriented quantum computing conference" style="width:100%"> 
+-->
+
+---
 
 *‘Quantum computing will change everything’, the man in front of me said. Standing tall and confident, he took another sip of his drink before continuing, ‘It will be the biggest revolution since the invention of the transistor. Imagine a world where we can cure any disease with personalised medicine. A world where new energy sources will free us from our dependence on fossil fuels. Not to mention that…’.*
 
@@ -46,7 +49,17 @@ Even though much remains uncertain, I think that a reliable indication of the pr
 
 This book is for precisely these people, who don’t need to understand all the technical details but who still need to talk, read, and write about quantum technologies. We will not dwell on the underlying maths or physics, but rather focus on the *functionality* of a quantum computer: the opportunities, threats, and concrete actions that organisations can take.
 
-How should you read this book? I chose to split the content into three parts. The first part contains the essentials that we recommend everyone should read. This is an efficient way to learn all the background that you need – it will prime you for understanding other sources and give you some depth in professional discussions or meetings. Going into more detail, Part Two and Three contain more information about the (software) applications and the (hardware) devices, respectively. A final, fourth part is reserved for additional resources that can be useful or fun when continuing your quantum journey.
+How should you read this book? I chose to split the content into three parts. The first part contains the essentials that we recommend everyone should read. This is an efficient way to learn all the background that you need – it will prime you for understanding other sources and give you some depth in professional discussions or meetings. It consists of the following chapters:
+
+{% comment %} The rows come from each chapter's front matter: title, reading_time and summary. {% endcomment %}
+{%- assign essentials = site.essentials | sort: "nav_order" %}
+
+| Chapter | Reading time | What you will learn |
+|:--|:--|:--|
+{% for chapter in essentials %}{% if chapter.summary %}| [{{ chapter.title }}]({{ chapter.url | relative_url }}) | {{ chapter.reading_time }}&nbsp;min | {{ chapter.summary }} |
+{% endif %}{% endfor %}
+
+Going into more detail, Part Two and Three contain more information about the (software) applications and the (hardware) devices, respectively. A final, fourth part is reserved for additional resources that can be useful or fun when continuing your quantum journey.
 
 [^1]: I am referring to Michio Kaku’s book *Quantum Supremacy*, but before you even consider reading it, you might like to see the book review by a professor in quantum computer science at <https://scottaaronson.blog/?p=7321>.
 
