@@ -1,5 +1,14 @@
 
 // ===========================
+// Page-wide: thin scrollbar in the palette colours (thumb, track)
+// ===========================
+
+body {
+	scrollbar-width: thin;
+	scrollbar-color: $qc-scrollbar-thumb $qc-cream;
+}
+
+// ===========================
 // Bingo table: make solid headers
 // Important: manually add the .bingo class after converting from Word!
 // ===========================
@@ -16,7 +25,7 @@
 	// box-shadow: 1px 1.3px 3px 0px #744b38;
 	// min-height: 300px !important;u
 	height: 130px !important;
-	background-color: #faf1e030
+	background-color: $qc-cream-tint;
 	// padding-top: 30px !important;
 }
 
@@ -41,13 +50,13 @@
 	font-size: 14px !important;
 	// text-align: center;
 	text-transform: uppercase;
-	color: #744b38;
+	color: $qc-copper-dark;
 }
 
 // Fancy gradients in primary headings
 h1 {
     -webkit-text-fill-color: transparent;
-    background-image: linear-gradient(10deg, #5b5962 5%, #b4785d 54%, #5b5962 94%);  // TODO: make these defined theme colors!
+    background-image: linear-gradient(10deg, $qc-slate 5%, $qc-copper 54%, $qc-slate 94%);
     -webkit-background-clip: text;
     background-clip: text;
 }
@@ -73,12 +82,12 @@ h4 {
 	margin: 1em;
 	padding: 1em;
 	background: white;
-    border: 1px solid $color-borders-soft;
-    /* border: 1px solid $color-borders-soft; */
+    border: 1px solid $qc-border-soft;
+    /* border: 1px solid $qc-border-soft; */
     border-radius: 4px;
     // box-shadow: 0 1px 2px rgba(0, 0, 0, 0.12), 0 3px 10px rgba(0, 0, 0, 0.08);
 	// box-shadow: 0 0 0 ;
-	background-color: #faf1e030;	// TODO make this a defined color?
+	background-color: $qc-cream-tint;
 
 }
 
@@ -87,9 +96,9 @@ h4 {
 
 p.recommendationbox, blockquote.recommendationbox, p.note, blockquote.note {
     background: white;
-    border: 1px solid $color-borders-soft;
-    border-left: 4px solid $color-borders-soft;
-    /* border: 1px solid $color-borders-soft; */
+    border: 1px solid $qc-border-soft;
+    border-left: 4px solid $qc-border-soft;
+    /* border: 1px solid $qc-border-soft; */
     border-radius: 4px;
     // box-shadow: 0 1px 2px rgba(0, 0, 0, 0.12), 0 3px 10px rgba(0, 0, 0, 0.08);
 	box-shadow: 0 0 0 ;
@@ -97,7 +106,7 @@ p.recommendationbox, blockquote.recommendationbox, p.note, blockquote.note {
 }
 
 p.recommendationbox::before, blockquote.recommendationbox::before {
-    color: $color-borders-soft;
+    color: $qc-border-soft;
     content: "See also";
     display: block;
     font-weight: bold;
@@ -112,12 +121,12 @@ p.recommendationbox::before, blockquote.recommendationbox::before {
 // ==============================
 
 fieldset {
-	border: 1px solid #744b38;		// TODO make this a defined theme color
+	border: 1px solid $qc-copper-dark;
     /* border-right: 2px solid #b1a29b; */
     border-radius: 4px;
     padding: 0.8rem;
     margin-top: 1em;
-    background-color: #faf1e030;
+    background-color: $qc-cream-tint;
 }
 
 // Make text fit the block better
@@ -142,8 +151,8 @@ details {
 	margin-top: 1em;
 
 	// Same settings as .recommendatiobox and .note
-	border: 1px solid $color-borders-soft;
-    border-left: 4px solid $color-borders-soft;
+	border: 1px solid $qc-border-soft;
+    border-left: 4px solid $qc-border-soft;
     border-radius: 4px;
 }
 
@@ -216,7 +225,7 @@ p:has(+ .caption) {
 	display: block;
 	font-size: larger;
 	content: "References";
-	color: #744b38;
+	color: $qc-copper-dark;
 }
 
 
@@ -241,7 +250,7 @@ p:has(+ .caption) {
     .search-input-wrap {
         border-radius: 20px;
 		// box-shadow: inset 1px 1.3px 0.1px 10px #744b38;
-        box-shadow: 1px 1.3px 3px 0px #744b38;
+        box-shadow: $qc-shadow;
 
 		// Make search span the whole textwidth
 		width: 100%;
@@ -254,7 +263,7 @@ p:has(+ .caption) {
 		// Make search span the whole textwidth
 		width: 100%;
 		min-width: 100%;
-		box-shadow: 1px 1.3px 3px 0px #744b38;
+		box-shadow: $qc-shadow;
 	}
 
 }
@@ -281,15 +290,14 @@ Phones / Ultra-small (min-width: 31.25rem)
 We avoid scrolling in the sidebar by setting body[position]=relative and sidebar[position]=absolute. 
 
 Colours:
-	r- egular background: #f9f0e0
-	- background of highlighted page: #fcf8f1
+	- regular background: $qc-cream
 */ 
 
 
 // Remove the borders around categories (for us, these are the 'parts')
 .nav-category {
-	border-top: 0px solid $color-borders-soft;
-	border-bottom: 0px solid $color-borders-soft;
+	border-top: 0px solid $qc-border-soft;
+	border-bottom: 0px solid $qc-border-soft;
 }
 
 // // Makes all elements (especially sidebar) take up all available vertical space. 
@@ -309,7 +317,7 @@ Colours:
 
 		// box-shadow: 1px 1.3px 3px 0px #c7c6c6; 
 		// box-shadow: 1px 1.3px 0.1px 0px #744b38;
-		box-shadow: 1px 1.3px 3px 0px #744b38;  // Box shadow, same as .search-input-wrap; // [inset] xstart, ystart, blur-size, shadow-size, color
+		box-shadow: $qc-shadow;
     }
 
 	// Create pretty borders for sidebar and search bar together. 
