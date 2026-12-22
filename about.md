@@ -96,7 +96,7 @@ The website [www.IntroToQuantum.org](https://www.introtoquantum.org) makes the t
 
 ## About the author
 
-<img src="/site-img/author-koen-groenland.jpg" alt="Koen Groenland on IntroToQuantum.org" style="width:200px; border-radius:15px; margin-top:40px">
+<img class="no-box" src="/site-img/author-koen-groenland.jpg" alt="Koen Groenland on IntroToQuantum.org" style="width:200px; border-radius:15px; margin-top:40px">
 
 Koen Groenland is a theoretical physicist with a PhD in the near-term applications of quantum computers. He works as an innovation officer at the University of Amsterdam, where he is responsible for setting up research collaborations and developing lifelong learning education for professionals. He is one of the driving forces behind QDNL Amsterdam, the innovation hub that accelerates the commercialisation of quantum technologies around the Dutch capital.
 
