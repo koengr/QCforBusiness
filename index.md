@@ -6,23 +6,20 @@ nav_exclude: true
 ---
 
 {%- comment -%}
-  Homepage. The text is ordinary Markdown; a few <div class="home-..."> wrappers place things side by side.
+  Homepage. The text is ordinary Markdown; a few <div class="home-..."> wrappers group the buttons, reviews and citation.
   All styles are in _sass/custom/_home.scss.
 {%- endcomment -%}
-
-<!-- Title and intro, with the book cover next to them (below them on small screens) -->
-<div class="home-hero" markdown="1">
-<div class="home-hero-text" markdown="1">
 
 # Quantum computing, without the hype
 
 *Introduction to Quantum Computing for Business* contains everything you should know about quantum technologies, without going into tedious technical details.
 {: .home-lead }
 
-</div>
-<div class="home-hero-cover">
-  <img src="/site-img/cover-small.png" alt="Cover of Introduction to Quantum Computing for Business">
-</div>
+<!-- The book in 3D (styles: .book-3d in _home.scss) -->
+<div class="book-3d">
+  <div class="book-3d__inner">
+    <img class="book-3d__cover" src="/site-img/cover-small.png" alt="Cover of Introduction to Quantum Computing for Business">
+  </div>
 </div>
 
 <div class="home-buttons">

@@ -3,33 +3,19 @@
 // ==============================
 // Homepage (index.md)
 //
-// The text on the homepage is ordinary Markdown. A few wrappers place things side by side:
-//   .home-hero      title + intro (.home-hero-text) next to the book cover (.home-hero-cover)
+// The text on the homepage is ordinary Markdown. A few wrappers group the rest:
+//   .book-3d        the book cover in 3D, below the first paragraph
 //   .home-buttons   "Start reading" and "Order the paperback"
 //   .home-reviews   the two reviews in a cream panel
 //   .home-cite      licence badge + one-line citation at the bottom
 // The "About" / "Start reading" pair at the bottom reuses .chapter-nav from _chapter.scss.
 //
-// Nothing here uses screen-size breakpoints: flexible widths make the cover drop below the text,
-// and the reviews go from two columns to one, as soon as there is not enough room.
+// Nothing here uses screen-size breakpoints: the buttons wrap, and the reviews go from two columns
+// to one, as soon as there is not enough room.
 // ==============================
 
-// Title and intro next to the cover.
-// The text column wants at least 20rem, the cover 11rem; with less room, the cover wraps below the text.
-.home-hero {
-	display: flex;
-	flex-wrap: wrap;
-	align-items: center;
-	gap: 2rem 3.5rem;
-}
-
-.home-hero-text {
-	flex: 999 1 20rem;  // the large grow factor gives the text all extra room, the cover keeps its size
-	min-width: 0;
-
-	h1 {
-		margin-top: 0;
-	}
+.main-content h1:has(+ .home-lead) {
+	margin-top: 0;
 }
 
 .main-content .home-lead {
@@ -42,22 +28,60 @@
 	}
 }
 
-.home-hero-cover {
-	flex: 1 1 11rem;
-	display: flex;
-	justify-content: center;
+// The book cover in 3D, turned slightly, with its pages and back cover drawn by ::before and ::after.
+// Credits to https://codepen.io/jeongmin-kim-the-flexboxer/pen/VwVqxRO
+.book-3d {
+	--book-thickness: 20px;
+	--cover-color: rgba(28, 104, 162, 0.83);  // back cover
 
-	img {
-		width: 100%;
-		max-width: 15.5rem;
-		height: auto;
-		margin: 0;
-		border-radius: 2px 5px 5px 2px;
-		box-shadow: 0 2px 4px rgba(46, 43, 48, 0.15), 18px 18px 30px -8px rgba(61, 61, 61, 0.45);
+	max-width: 250px;
+	margin: 2.5rem auto 3rem;
+	perspective: 1000px;
+}
+
+.book-3d__inner {
+	position: relative;
+	transform-style: preserve-3d;
+	transform: rotateY(-25deg);
+
+	// Pages
+	&::before {
+		content: "";
+		position: absolute;
+		top: 0;
+		left: 100%;
+		width: calc(var(--book-thickness) * 2);
+		height: 100%;
+		transform: translate(-55%, 0) rotateY(90deg);
+		background: repeating-linear-gradient(90deg, #fff 0, hsl(0, 0%, 94%) 2.5%, #fff 5%);
+	}
+
+	// Back cover
+	&::after {
+		content: "";
+		position: absolute;
+		top: 0;
+		left: 0;
+		width: 100.2%;
+		height: 100%;
+		transform: translateZ(calc(var(--book-thickness) * -1));
+		border-radius: 0 2px 2px 0;
+		background-color: var(--cover-color);
+		box-shadow: 24px 15px 20px 0 rgba(61, 61, 61, 0.64);
 	}
 }
 
-// Two buttons below the title, each with a small label above its text
+.main-content .book-3d__cover {
+	display: block;
+	width: 100%;
+	height: auto;
+	margin: 0;
+	border-radius: 0 2px 2px 0;
+	transform: translateZ(var(--book-thickness));
+	box-shadow: 0 0 20px 0 rgba(0, 0, 0, 0.4);
+}
+
+// Two buttons below the book, each with a small label above its text
 .home-buttons {
 	display: flex;
 	flex-wrap: wrap;
