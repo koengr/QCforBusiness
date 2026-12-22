@@ -101,6 +101,30 @@ Do you prefer a printed version? A paperback will be released soon!
 
 Koen Groenland is a theoretical physicist with a PhD in the near-term applications of quantum computers. He works as an innovation officer at the University of Amsterdam, where he is responsible for setting up research collaborations and developing lifelong learning education for professionals. He is one of the driving forces behind Quantum.Amsterdam, the innovation hub that drives the commercialisation of quantum technologies around the Dutch capital.
 
+## How to cite
+
+To cite the book, please use:
+
+> Groenland, K. (2025). *Introduction to Quantum Computing for Business*. Amsterdam University Press. [https://doi.org/10.1515/9789048568994](https://doi.org/10.1515/9789048568994)
+
+Or in BibTeX:
+
+```bibtex
+@book{groenland2025introduction,
+  author    = {Groenland, Koen},
+  title     = {Introduction to Quantum Computing for Business},
+  publisher = {Amsterdam University Press},
+  address   = {Amsterdam},
+  year      = {2025},
+  isbn      = {9789048568994},
+  doi       = {10.1515/9789048568994}
+}
+```
+
+This website may contain updates that are not in the printed book. To cite the online version, add the web address and the date you accessed it, for example:
+
+> Groenland, K. (2025). *Introduction to Quantum Computing for Business* (online edition). Retrieved 22 December 2026, from [https://www.introtoquantum.org](https://www.introtoquantum.org)
+
 ## Licence
 
 <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" rel="license"><img src="/site-img/cc-by-nc-nd.svg" alt="Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 licence (CC BY-NC-ND 4.0)" style="width:88px; margin-top:1em"></a>
