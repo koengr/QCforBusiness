@@ -54,6 +54,14 @@ body {
 	}
 }
 
+// Formulas (MathJax) that are wider than the screen scroll sideways in their own area,
+// instead of making the whole page wider (which leaves a gap at the right edge on phones).
+mjx-container[display="true"] {
+	max-width: 100%;
+	overflow-x: auto;
+	overflow-y: hidden;
+}
+
 // The theme's h4 is small and uppercase; make it a regular heading
 h4 {
 	text-transform: none;
