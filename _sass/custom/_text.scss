@@ -1,5 +1,5 @@
 // ==============================
-// Text: headings, images, captions, footnotes, scrollbar
+// Text: fonts, headings, images, captions, footnotes, scrollbar
 // ==============================
 
 // Thin scrollbar in the palette colours (thumb, track)
@@ -12,12 +12,46 @@ body {
 // Headings
 // ------------------------------
 
-// Primary headings get a colour gradient
-h1 {
-	-webkit-text-fill-color: transparent;
-	background-image: linear-gradient(10deg, $qc-slate 5%, $qc-copper 54%, $qc-slate 94%);
-	-webkit-background-clip: text;
-	background-clip: text;
+// Reading text and headings in the serif font ($qc-serif, see setup.scss).
+// Tables, code, buttons and small labels keep the theme's sans-serif.
+.main-content {
+	font-family: $qc-serif;
+	font-size: 1.0625rem;  // 17px; the serif looks smaller than the sans-serif at the same size
+	line-height: 1.65;
+
+	@include mq(md) {
+		font-size: 1.1875rem;  // 19px
+	}
+
+	h1, h2, h3, h4, h5, h6 {
+		font-family: $qc-serif;
+		font-weight: 500;
+	}
+
+	// Chapter titles: large and dark
+	h1 {
+		font-size: 2.25rem;
+		line-height: 1.1;
+		letter-spacing: -0.01em;
+		color: $qc-ink;
+
+		@include mq(md) {
+			font-size: 3.25rem;  // 52px
+		}
+	}
+
+	h2 {
+		font-size: 1.625rem;
+		line-height: 1.2;
+
+		@include mq(md) {
+			font-size: 1.875rem;  // 30px
+		}
+	}
+
+	table, .btn {
+		font-family: $body-font-family;
+	}
 }
 
 // The theme's h4 is small and uppercase; make it a regular heading
@@ -25,17 +59,6 @@ h4 {
 	text-transform: none;
 	letter-spacing: 0;
 	@include fs-4;  // keep last: it contains media queries (avoids Sass's mixed-declarations warning)
-}
-
-// Small uppercase labels: the "Contents" heading at the start of each chapter
-// and the "At a glance" legend (see _boxes.scss)
-.mini-header,
-.at-a-glance > legend {
-	padding: 0 1em;
-	font-weight: 600;
-	font-size: 14px !important;
-	text-transform: uppercase;
-	color: $qc-copper-dark;
 }
 
 // ------------------------------
@@ -48,20 +71,27 @@ img {
 	margin: auto;
 }
 
-// Space around images (the <p> they sit in), but less above a caption
-p:has(img) {
-	margin-top: 2.4em;
-	margin-bottom: 2.4em;
+// Images sit in a white rounded box (the <p> around them), the same shape as "At a glance".
+// Less space below the box when a caption follows.
+.main-content p:has(> img) {
+	margin: 2em 0;
+	padding: 1.75rem 1.5rem 1.25rem;
+	background: white;
+	border: 1px solid $qc-line;
+	border-radius: 14px;
 }
 
-p:has(+ .caption) {
-	margin-bottom: 0.5em;
+.main-content p:has(+ .caption) {
+	margin-bottom: 0.6em;
 }
 
 // Figure captions: add {: .caption } below the image in Markdown
 // (pandoc doesn't convert Word's native captions well)
 .caption {
-	font-size: small;
+	font-family: $body-font-family;
+	font-size: 0.875rem;
+	line-height: 1.5;
+	color: $qc-muted;
 }
 
 // ------------------------------

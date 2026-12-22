@@ -16,6 +16,12 @@ $qc-copper-dark:  #744b38;  // headings, borders, shadows, small labels
 $qc-slate:        #5b5962;  // ends of the h1 gradient
 $qc-cream:        #f9f0e0;  // sidebar background
 $qc-border-soft:  #b1a29b;  // soft grey-brown border of notes, details, boxes
+$qc-copper-text:  #9a6047;  // copper that is dark enough for small text (5:1 on the page background)
+$qc-ink:          #2e2b30;  // chapter titles
+$qc-muted:        #6b6570;  // reading time, captions, "Previous" label
+$qc-label:        #6b5a50;  // small uppercase labels such as "Contents"
+$qc-line:         #ece3d6;  // thin warm lines: image boxes, contents list, chapter navigation
+$qc-page:         #fffdf9;  // page background (a warm off-white)
 
 // Derived colours
 $qc-cream-tint:      rgba($qc-cream, 0.19);  // faint background of boxes and tables
@@ -29,6 +35,15 @@ $faintgray-000: #f4f2f1;
 $faintgray-100: color.adjust($faintgray-000, $lightness: -1%);
 $faintgray-200: color.adjust($faintgray-000, $lightness: -1%);
 $faintgray-300: color.adjust($faintgray-000, $lightness: -30%);
+
+// ==============================
+// Fonts
+// ==============================
+
+// Reading text and headings use Newsreader, a serif made for long texts on screen.
+// It is hosted on this site (assets/fonts/, declared in _fonts.scss), so readers' browsers don't contact Google.
+// The sidebar, search bar, labels and tables keep the theme's sans-serif ($body-font-family).
+$qc-serif: "Newsreader", Georgia, "Times New Roman", serif;
 
 // ==============================
 // Layout

@@ -1,0 +1,207 @@
+@use "sass:color";
+
+// ==============================
+// Chapter pages: the top of a chapter and the previous/next buttons at the bottom
+//
+// The top of a chapter, in Markdown:
+//   {% include chapter-label.html %}          → "Chapter 1"            (.chapter-label)
+//   # Title
+//   {% include reading-info.html minutes=20 %} → "20 min read  Updated 7 February 2025" (.reading-info)
+//   ### Contents  {: .mini-header }  + - TOC {:toc}  → contents list   (#markdown-toc)
+//   <fieldset class="at-a-glance" markdown="1">  → cream "At a glance" panel
+// The buttons come from _includes/footer_custom.html (.chapter-nav).
+// ==============================
+
+// "Chapter 1" above the title
+.main-content .chapter-label {
+	margin: 0;
+	font-family: $body-font-family;
+	font-size: 0.8125rem;  // 13px
+	font-weight: 600;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	color: $qc-copper-text;
+
+	+ h1 {
+		margin-top: 0.25em;
+	}
+}
+
+// Reading time (with a clock) and last update, on one line below the title
+.main-content .reading-info {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5em 1.25em;
+	margin-top: 0.75rem;
+	font-family: $body-font-family;
+	font-size: 0.875rem;
+	line-height: 1.4;
+	color: $qc-muted;
+
+	span {
+		display: inline-flex;
+		align-items: center;
+		gap: 6px;
+	}
+
+	svg {
+		width: 15px;
+		height: 15px;
+		fill: none;
+		stroke: currentColor;
+		stroke-width: 2;
+	}
+}
+
+// "Contents" label
+.main-content .mini-header {
+	margin: 2rem 0 0.75rem;
+	padding: 0;
+	font-family: $body-font-family;
+	font-size: 0.6875rem !important;  // 11px; !important beats the theme's heading sizes
+	font-weight: 600;
+	letter-spacing: 0.1em;
+	text-transform: uppercase;
+	color: $qc-label;
+}
+
+// The contents list itself (kramdown's generated table of contents):
+// a plain list with a thin line on its left, no bullets
+.main-content #markdown-toc {
+	margin: 0;
+	padding-left: 0;
+	border-left: 1px solid $qc-line;
+	font-family: $body-font-family;
+	font-size: 0.875rem;
+	line-height: 1.4;
+
+	ul {
+		padding-left: 0.875rem;  // indent sub-sections
+		margin: 0;
+	}
+
+	li {
+		margin: 0;
+
+		&::before {
+			content: none;  // no theme bullet
+		}
+	}
+
+	a {
+		display: block;
+		padding: 6px 14px;
+		color: $qc-slate;
+		text-decoration: none;
+
+		&:hover {
+			color: $qc-copper-dark;
+			text-decoration: underline;
+		}
+	}
+}
+
+// "At a glance": a cream rounded panel with an eye symbol in its label
+//   <fieldset class="at-a-glance" markdown="1">
+//   <legend>At a glance</legend>
+//   ...
+//   </fieldset>
+.main-content .at-a-glance {
+	margin: 2.25rem 0 2.5rem;
+	padding: 1.5rem 1.75rem;
+	border: 0;
+	border-radius: 14px;
+	background: $qc-cream;
+	font-family: $body-font-family;
+	font-size: 1.0625rem;  // 17px
+	line-height: 1.6;
+
+	// A fieldset puts its legend on the border; floating it puts it inside the panel, as a normal line
+	> legend {
+		float: left;
+		width: 100%;
+		display: flex;
+		align-items: center;
+		gap: 8px;
+		margin-bottom: 0.25rem;
+		padding: 0;
+		font-size: 0.75rem;  // 12px
+		font-weight: 600;
+		letter-spacing: 0.1em;
+		text-transform: uppercase;
+		color: $qc-copper-dark;
+
+		// Eye symbol (stroke colour = $qc-copper-dark, written as %23744b38)
+		&::before {
+			content: "";
+			flex: none;
+			width: 16px;
+			height: 16px;
+			background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23744b38' stroke-width='2'%3E%3Cpath d='M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z'/%3E%3Ccircle cx='12' cy='12' r='3'/%3E%3C/svg%3E") no-repeat center / contain;
+		}
+	}
+
+	> p {
+		clear: left;
+		margin: 0.6em 0 0;
+	}
+}
+
+// The panel already separates the summary from the text: hide the line that follows it in the chapters
+.main-content .at-a-glance + hr {
+	display: none;
+}
+
+// Previous / next chapter buttons at the bottom of each chapter
+.chapter-nav {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 1rem;
+	margin-top: 1.5rem;  // the theme's footer already draws a line above
+
+	a {
+		flex: 1 1 15rem;
+		display: flex;
+		flex-direction: column;
+		gap: 0.25rem;
+		padding: 1.125rem 1.25rem;
+		border-radius: 14px;
+		text-decoration: none;
+	}
+
+	.chapter-nav-label {
+		font-family: $body-font-family;
+		font-size: 0.8125rem;
+	}
+
+	.chapter-nav-title {
+		font-family: $qc-serif;
+		font-size: 1.1875rem;
+		line-height: 1.3;
+	}
+
+	.chapter-nav-prev {
+		border: 1px solid $qc-line;
+		color: $qc-ink;
+
+		.chapter-nav-label { color: $qc-muted; }
+
+		&:hover { border-color: $qc-copper; }
+	}
+
+	.chapter-nav-next {
+		margin-left: auto;  // stays on the right when there is no "Previous"
+		text-align: right;
+		background: $qc-copper-dark;
+		color: white;
+
+		.chapter-nav-label { color: $qc-cream; }
+
+		&:hover { background: color.adjust($qc-copper-dark, $lightness: -6%); }
+	}
+
+	a:focus-visible {
+		outline: 2px solid $qc-copper;
+		outline-offset: 3px;
+	}
+}

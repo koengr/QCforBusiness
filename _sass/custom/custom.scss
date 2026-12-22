@@ -3,7 +3,9 @@
 //
 // Imports are resolved relative to this folder first (_sass/custom/).
 
+@import "fonts";        // Newsreader, hosted on this site
 @import "text";         // headings, images, captions, footnotes, scrollbar
-@import "boxes";        // notes, "See also", details, "At a glance", example papers
-@import "site-layout";  // sidebar, logo, search bar, next-chapter button
+@import "boxes";        // notes, "See also", details, example papers
+@import "chapter";      // top of a chapter (label, reading time, contents, "At a glance") and previous/next buttons
+@import "site-layout";  // sidebar, logo, search bar
 @import "pages";        // styles for individual pages (hype bingo)

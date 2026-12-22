@@ -1,5 +1,5 @@
 // ==============================
-// Site layout: sidebar, logo, search bar, next-chapter button
+// Site layout: sidebar, logo, search bar
 //
 // Screen sizes:
 //   phones           below mq(md)        no sidebar; small logo (site-img/header-mobile.webp, set in _config.yml)
@@ -11,15 +11,6 @@
 .nav-category {
 	border-top: none;
 	border-bottom: none;
-}
-
-// "Next chapter" button at the bottom of each chapter (_includes/footer_custom.html)
-.btn-next {
-	display: block;
-	margin-top: 1.5em;
-	padding: 1em 2em;
-	text-align: center;
-	align-content: center;
 }
 
 @include mq(md) {

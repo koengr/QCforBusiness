@@ -1,5 +1,5 @@
 // ==============================
-// Boxes: notes, "See also", details, "At a glance", example papers
+// Boxes: notes, "See also", details, example papers ("At a glance" is in _chapter.scss)
 // ==============================
 
 // Callouts ".note" and ".recommendationbox" are defined in _config.yml (callouts:).
@@ -86,26 +86,6 @@ details.collapsible-section {
 
 	@media (prefers-reduced-motion: reduce) {
 		> summary::before { transition: none; }
-	}
-}
-
-// "At a glance" summary at the start of a chapter:
-//   <fieldset class="at-a-glance" markdown="1">
-//   <legend>At a glance</legend>
-//   ...
-//   </fieldset>
-// The legend is styled together with .mini-header in _text.scss.
-.at-a-glance {
-	border: 1px solid $qc-copper-dark;
-	border-radius: 4px;
-	padding: 0.8rem;
-	margin-top: 1em;
-	background-color: $qc-cream-tint;
-
-	> p {
-		margin-top: 0.2em;
-		margin-bottom: 0.5em;
-		padding-left: 0.5em;
 	}
 }
 
