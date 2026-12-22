@@ -49,6 +49,16 @@ body {
 		}
 	}
 
+	// Between h2 and the reading text (the theme's h3 was about as small as the text)
+	h3 {
+		font-size: 1.3125rem;
+		line-height: 1.3;
+
+		@include mq(md) {
+			font-size: 1.4375rem;  // 23px
+		}
+	}
+
 	table, .btn {
 		font-family: $body-font-family;
 	}
