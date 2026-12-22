@@ -1,9 +1,7 @@
-<!-- We add MathJax to the head of every page, as long as the page is in a collection. -->
+<!-- MathJax renders the formulas in the chapters (only loaded on chapter pages, i.e. pages in a collection).
+     Kramdown outputs inline maths as \( ... \) and display maths as \[ ... \], which MathJax 3 recognises by default. -->
 {% if page.collection != nil %}
-    <!-- <script src="https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML" type="text/javascript"></script> -->
-    <!-- <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/core.min.js" integrity="sha512-Vj8DsxZwse5LgmhPlIXhSr/+mwl8OajbZVCr4mX/TcDjwU1ijG6A15cnyRXqZd2mUOQqRk4YbQdc7XhvedWqMg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script> -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.0/MathJax.js?config=TeX-AMS_HTML-full"> </script>
-    
+    <script id="MathJax-script" async src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-chtml.min.js"></script>
 {% endif %} 
 
 <!-- GoatCounter is a privacy-concious visitor counter. It does not track any personal data.  -->
