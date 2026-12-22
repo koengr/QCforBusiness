@@ -89,19 +89,20 @@ This book is the perfect introduction to the opportunities and threats of quantu
 
 *This book offers a well-rounded, scientifically accurate overview of quantum technology, highlighting its significant potential for innovation.* - **Christian Schaffner, Professor in Theoretical Computer Science, Director of QuSoft**
 
-## About *Intro To Quantum*
+## About the web version *Intro To Quantum*
 
-The website [www.IntroToQuantum.org](https://www.introtoquantum.org) makes the texts of Introduction to Quantum Computing for Business freely available everyone to read, conveniently from your webbrowser. It can include occasional updates and adds plenty of useful links to other resources. 
+The website [www.IntroToQuantum.org](https://www.introtoquantum.org) makes the texts of Introduction to Quantum Computing for Business freely available everyone to read, conveniently from your webbrowser. It includes occasional updates and adds plenty of useful links to other resources. 
 
-Do you prefer a printed version? A paperback will be released soon! 
 
 ## About the author
 
 <img src="/site-img/author-koen-groenland.jpg" alt="Koen Groenland on IntroToQuantum.org" style="width:200px; border-radius:15px; margin-top:40px">
 
-Koen Groenland is a theoretical physicist with a PhD in the near-term applications of quantum computers. He works as an innovation officer at the University of Amsterdam, where he is responsible for setting up research collaborations and developing lifelong learning education for professionals. He is one of the driving forces behind Quantum.Amsterdam, the innovation hub that accelerates the commercialisation of quantum technologies around the Dutch capital.
+Koen Groenland is a theoretical physicist with a PhD in the near-term applications of quantum computers. He works as an innovation officer at the University of Amsterdam, where he is responsible for setting up research collaborations and developing lifelong learning education for professionals. He is one of the driving forces behind QDNL Amsterdam, the innovation hub that accelerates the commercialisation of quantum technologies around the Dutch capital.
 
-## How to cite
+<details class="collapsible-section" open markdown="1">
+
+<summary><h2 id="how-to-cite">How to cite</h2></summary>
 
 To cite the book, please use:
 
@@ -132,8 +133,14 @@ This website may contain updates that are not in the printed book. To cite the o
   });
 </script>
 
-## Licence
+</details>
+
+<details class="collapsible-section" open markdown="1">
+
+<summary><h2 id="licence">Licence</h2></summary>
 
 <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" rel="license"><img src="/site-img/cc-by-nc-nd.svg" alt="Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 licence (CC BY-NC-ND 4.0)" style="width:150px; margin-top:1em"></a>
 
 Unless stated otherwise, the texts on this website are licensed under a [Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International licence](https://creativecommons.org/licenses/by-nc-nd/4.0/) (CC BY-NC-ND 4.0). You may share them for non-commercial purposes, with attribution and without changes.
+
+</details>

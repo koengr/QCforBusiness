@@ -36,6 +36,59 @@ details {
 	}
 }
 
+// Collapsible section: a normal heading with an arrow in front, no box.
+//   <details class="collapsible-section" markdown="1">
+//   <summary><h2 id="some-id">Heading</h2></summary>
+//   ...
+//   </details>
+details.collapsible-section {
+	border: 0;
+	border-radius: 0;
+	padding: 0;
+	margin-top: 0;
+
+	> summary {
+		display: flex;
+		align-items: center;
+		gap: 0.5em;
+		margin-top: 1.5em;
+		cursor: pointer;
+		list-style: none;          // hide the browser's own triangle (Firefox, Chrome)
+		&::-webkit-details-marker { display: none; }  // ... and Safari
+
+		// The arrow: a small chevron that points right when closed, down when open
+		&::before {
+			content: "";
+			flex: none;
+			width: 0.45em;
+			height: 0.45em;
+			margin-right: 0.15em;
+			border-right: 2px solid $qc-copper-dark;
+			border-bottom: 2px solid $qc-copper-dark;
+			transform: rotate(-45deg);
+			transition: transform 0.15s ease;
+		}
+
+		&:focus-visible {
+			outline: 2px solid $qc-copper;
+			outline-offset: 4px;
+			border-radius: 4px;
+		}
+
+		> h2 {
+			margin: 0;
+		}
+	}
+
+	&[open] > summary::before {
+		transform: rotate(45deg);
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		> summary::before { transition: none; }
+	}
+}
+
 // "At a glance" summary at the start of a chapter:
 //   <fieldset class="at-a-glance" markdown="1">
 //   <legend>At a glance</legend>
