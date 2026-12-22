@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Preface: why this book?"
+title: "Preface"
 nav_order: 1
 ---
  

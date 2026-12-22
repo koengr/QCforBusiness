@@ -96,7 +96,7 @@ Several programming packages for quantum computers exist, mostly maintained by m
 
 - [**IQT (Inside Quantum Technology)**](http://iqtevent.com/)
 
-- [**Quantum.Tech (organised by Alpha Events)**](https://new.quantumtechdigital.co.uk/)
+- [**Quantum.Tech (organised by Alpha Events)**](https://quantumtechdigital.co.uk/)
 
 - [**Commercialising Quantum (organised by The Economist)**](https://events.economist.com/commercialising-quantum/)
 

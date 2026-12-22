@@ -1,8 +1,10 @@
-<!-- ---
+---
 title: Boxes NWE
 layout: default
 nav_order: 100
---- -->
+nav_exclude: true
+
+---
 
 
 

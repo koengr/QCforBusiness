@@ -1,9 +1,8 @@
- <!--
 ---
-title: This page shows the ToC
+title: This page shows a ToC
 layout: frontpage
+nav_exclude: true
 ---
--->
 
 ## Introduction to Quantum Computing for Business
 
@@ -45,15 +44,15 @@ computers, without going into tedious technical details. It answers questions su
                 </button>
                 {%- endif -%}
                 <div class="nav-category">{{ collection_value.name }}</div>
-                {% include components/nav.html pages=collection %}
+                {% include components/nav/pages.html pages=collection %}
               </li>
             </ul>
           {% else %}
             <div class="nav-category">{{ collection_value.name }}</div>
-            {% include components/nav.html pages=collection %}
+            {% include components/nav/pages.html pages=collection %}
           {% endif %}
         {% else %}
-          {% include components/nav.html pages=collection %}
+          {% include components/nav/pages.html pages=collection %}
         {% endif %}
       {% endif %}
     {% endfor %}
