@@ -22,8 +22,8 @@ Reading time: 17 minutes
 
 
 
-<fieldset class="field-set" markdown="1"> 
-<legend class="leg-title mini-header">At a glance</legend>
+<fieldset class="at-a-glance" markdown="1">
+<legend>At a glance</legend>
 
 To run long computations, we need to dramatically reduce the likelihood of error in each computational step – not just a little bit, but by a factor of millions. 
 

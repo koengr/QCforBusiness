@@ -22,8 +22,8 @@ Reading time: 13 minutes
 
 
 
-<fieldset class="field-set" markdown="1"> 
-<legend class="leg-title mini-header">At a glance</legend>
+<fieldset class="at-a-glance" markdown="1">
+<legend>At a glance</legend>
 
 Quantum technology is an umbrella term for devices that exploit quantum phenomena such as superposition and entanglement. The most notable innovations are expected in computers, networks, sensors, and simulators.
 

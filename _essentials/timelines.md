@@ -22,8 +22,8 @@ Reading time: 24 minutes
 
 
 
-<fieldset class="field-set" markdown="1"> 
-<legend class="leg-title mini-header">At a glance</legend>
+<fieldset class="at-a-glance" markdown="1">
+<legend>At a glance</legend>
 
 The earliest commercial quantum applications will need several million qubits, according to the most rigorous studies.
 

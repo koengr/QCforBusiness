@@ -1,0 +1,25 @@
+// ==============================
+// Styles for individual pages
+// ==============================
+
+// Hype bingo (_resources/hype-bingo.md).
+// After converting the table from Word, add class="bingo" to the <table> by hand.
+.bingo {
+	padding-top: 50px;
+	padding-bottom: 70px;
+
+	td {
+		border: 1px solid;
+		border-bottom: 1px solid !important;
+		height: 130px !important;
+		background-color: $qc-cream-tint;
+	}
+
+	@include mq(md) {
+		td {
+			font-size: 12px !important;
+			text-align: center;
+			width: 25%;
+		}
+	}
+}

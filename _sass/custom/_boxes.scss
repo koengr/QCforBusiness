@@ -1,0 +1,67 @@
+// ==============================
+// Boxes: notes, "See also", details, "At a glance", example papers
+// ==============================
+
+// Callouts ".note" and ".recommendationbox" are defined in _config.yml (callouts:).
+// We replace the theme's coloured style with a plain soft border.
+p.note, blockquote.note,
+p.recommendationbox, blockquote.recommendationbox {
+	@include soft-box;
+	background: white;
+	box-shadow: none;
+}
+
+p.recommendationbox::before, blockquote.recommendationbox::before {
+	color: $qc-border-soft;
+	content: "See also";
+	display: block;
+	font-weight: bold;
+	text-transform: uppercase;
+	font-size: 0.75em;
+	padding-bottom: 0.125rem;
+}
+
+// Expandable boxes: use <details> with a <summary> line
+details {
+	@include soft-box;
+	margin-top: 1em;
+
+	summary {
+		font-weight: 550;
+	}
+
+	// Less space below a list, e.g. when a <details> box holds a table of contents
+	> ul {
+		margin-bottom: 0.3em;
+	}
+}
+
+// "At a glance" summary at the start of a chapter:
+//   <fieldset class="at-a-glance" markdown="1">
+//   <legend>At a glance</legend>
+//   ...
+//   </fieldset>
+// The legend is styled together with .mini-header in _text.scss.
+.at-a-glance {
+	border: 1px solid $qc-copper-dark;
+	border-radius: 4px;
+	padding: 0.8rem;
+	margin-top: 1em;
+	background-color: $qc-cream-tint;
+
+	> p {
+		margin-top: 0.2em;
+		margin-bottom: 0.5em;
+		padding-left: 0.5em;
+	}
+}
+
+// Example papers: <div class="examplepaper" markdown="1">
+.examplepaper {
+	font-size: 0.875rem;
+	margin: 1em;
+	padding: 1em;
+	border: 1px solid $qc-border-soft;
+	border-radius: 4px;
+	background-color: $qc-cream-tint;
+}

@@ -22,8 +22,8 @@ Reading time: 20 minutes
 
 
 
-<fieldset class="field-set" markdown="1"> 
-<legend class="leg-title mini-header">At a glance</legend>
+<fieldset class="at-a-glance" markdown="1">
+<legend>At a glance</legend>
 
 You don’t need to understand quantum mechanics to understand the *functionality* of quantum computers.
 

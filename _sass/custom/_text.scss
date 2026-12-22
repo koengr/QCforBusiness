@@ -1,0 +1,81 @@
+// ==============================
+// Text: headings, images, captions, footnotes, scrollbar
+// ==============================
+
+// Thin scrollbar in the palette colours (thumb, track)
+body {
+	scrollbar-width: thin;
+	scrollbar-color: $qc-scrollbar-thumb $qc-cream;
+}
+
+// ------------------------------
+// Headings
+// ------------------------------
+
+// Primary headings get a colour gradient
+h1 {
+	-webkit-text-fill-color: transparent;
+	background-image: linear-gradient(10deg, $qc-slate 5%, $qc-copper 54%, $qc-slate 94%);
+	-webkit-background-clip: text;
+	background-clip: text;
+}
+
+// The theme's h4 is small and uppercase; make it a regular heading
+h4 {
+	text-transform: none;
+	letter-spacing: 0;
+	@include fs-4;  // keep last: it contains media queries (avoids Sass's mixed-declarations warning)
+}
+
+// Small uppercase labels: the "Contents" heading at the start of each chapter
+// and the "At a glance" legend (see _boxes.scss)
+.mini-header,
+.at-a-glance > legend {
+	padding: 0 1em;
+	font-weight: 600;
+	font-size: 14px !important;
+	text-transform: uppercase;
+	color: $qc-copper-dark;
+}
+
+// ------------------------------
+// Images and captions
+// ------------------------------
+
+// Centre all images
+img {
+	display: block;
+	margin: auto;
+}
+
+// Space around images (the <p> they sit in), but less above a caption
+p:has(img) {
+	margin-top: 2.4em;
+	margin-bottom: 2.4em;
+}
+
+p:has(+ .caption) {
+	margin-bottom: 0.5em;
+}
+
+// Figure captions: add {: .caption } below the image in Markdown
+// (pandoc doesn't convert Word's native captions well)
+.caption {
+	font-size: small;
+}
+
+// ------------------------------
+// Footnotes: the references list at the end of some chapters
+// ------------------------------
+
+.footnotes {
+	font-size: small;
+	margin-top: 2rem;
+
+	&::before {
+		display: block;
+		font-size: larger;
+		content: "References";
+		color: $qc-copper-dark;
+	}
+}

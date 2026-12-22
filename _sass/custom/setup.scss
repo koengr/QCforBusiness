@@ -1,3 +1,5 @@
+@use "sass:color";
+
 // ==============================
 // Site palette: the single place where colours are defined.
 //
@@ -17,13 +19,33 @@ $qc-border-soft:  #b1a29b;  // soft grey-brown border of notes, details, boxes
 
 // Derived colours
 $qc-cream-tint:      rgba($qc-cream, 0.19);  // faint background of boxes and tables
-$qc-cream-light:     lighten($qc-cream, 4%);
-$qc-scrollbar-thumb: darken($qc-cream, 8%);
+$qc-cream-light:     color.adjust($qc-cream, $lightness: 4%);
+$qc-scrollbar-thumb: color.adjust($qc-cream, $lightness: -8%);
 $qc-shadow:          1px 1.3px 3px 0 $qc-copper-dark;  // sidebar, search bar
 
 // Callout colour "faintgray" (used by the recommendationbox callout in _config.yml).
 // Just the Docs expects the four shades -000 to -300 for every callout colour.
 $faintgray-000: #f4f2f1;
-$faintgray-100: darken($faintgray-000, 1%);
-$faintgray-200: darken($faintgray-000, 1%);
-$faintgray-300: darken($faintgray-000, 30%);
+$faintgray-100: color.adjust($faintgray-000, $lightness: -1%);
+$faintgray-200: color.adjust($faintgray-000, $lightness: -1%);
+$faintgray-300: color.adjust($faintgray-000, $lightness: -30%);
+
+// ==============================
+// Layout
+// ==============================
+
+// Wide screens get an extra-wide sidebar. Smaller breakpoints use the theme's mq() mixin:
+// mq(sm) = 31.25rem (large phones), mq(md) = 50rem (sidebar appears), mq(lg) = 66.5rem (laptops).
+$qc-wide-screen: 1270px;
+
+// ==============================
+// Mixins
+// ==============================
+
+// Soft bordered box with a thicker left edge: notes, "See also" boxes and <details>.
+@mixin soft-box {
+	border: 1px solid $qc-border-soft;
+	border-left: 4px solid $qc-border-soft;
+	border-radius: 4px;
+	padding: 0.8rem;
+}

@@ -1,0 +1,100 @@
+// ==============================
+// Site layout: sidebar, logo, search bar, next-chapter button
+//
+// Screen sizes:
+//   phones           below mq(md)        no sidebar; small logo (site-img/header-mobile.webp, set in _config.yml)
+//   tablets/laptops  mq(md) = 50rem      sidebar appears as a rounded panel; large logo
+//   wide screens     $qc-wide-screen     extra-wide sidebar (23.5rem instead of 16.5rem), centred with the page
+// ==============================
+
+// No borders between the parts in the navigation
+.nav-category {
+	border-top: none;
+	border-bottom: none;
+}
+
+// "Next chapter" button at the bottom of each chapter (_includes/footer_custom.html)
+.btn-next {
+	display: block;
+	margin-top: 1.5em;
+	padding: 1em 2em;
+	text-align: center;
+	align-content: center;
+}
+
+@include mq(md) {
+
+	// Sidebar: a rounded panel with a shadow that scrolls with the page
+	.side-bar {
+		border-right: none;
+		border-radius: 0 20px 20px 0;
+		position: absolute;  // scrolls with the page instead of separately
+		height: auto;        // instead of 100%, which can cut off items on small screens
+		box-shadow: $qc-shadow;
+	}
+
+	// Large logo
+	.site-logo {
+		background-image: url(/site-img/header.webp);
+		background-position: center;
+	}
+
+	.site-header {
+		height: 12rem;
+		max-height: 12rem;
+		border-bottom: none;
+	}
+
+	.site-nav {
+		padding-top: 2rem;
+		padding-bottom: 2.4rem;
+	}
+
+	// Search bar: same width as the text, rounded, with the sidebar's shadow.
+	// Structure: .main-header > .search > .search-input-wrap + .search-results
+	.main-header {
+		padding-left: 2rem;   // same as .main-content-wrap
+		padding-right: 2rem;
+		border: none;
+	}
+
+	.search-input-wrap {
+		border-radius: 20px;
+		box-shadow: $qc-shadow;
+		width: 100%;
+		min-width: 100%;
+	}
+
+	.search-results {
+		width: 100%;
+		min-width: 100%;
+		box-shadow: $qc-shadow;
+	}
+
+	// Line up the top of the sidebar and the search bar
+	.search, .side-bar {
+		margin-top: 10px;
+	}
+
+	// Space between sidebar and content (flex items can't use margins for this)
+	.main {
+		padding-left: 20px;
+	}
+}
+
+@media (min-width: $qc-wide-screen) {
+
+	.side-bar {
+		width: 23.5rem;                          // theme default: 16.5rem
+		margin-left: calc((100% - 80rem) / 2);   // keep the sidebar next to the centred page
+		border-radius: 20px;
+	}
+
+	.site-nav, .site-header, .site-footer {
+		width: 23.5rem;
+	}
+
+	.site-header {
+		margin-top: 2em;
+	}
+}

@@ -22,8 +22,8 @@ Reading time: 28 minutes
 
 
 
-<fieldset class="field-set" markdown="1"> 
-<legend class="leg-title mini-header">At a glance</legend>
+<fieldset class="at-a-glance" markdown="1">
+<legend>At a glance</legend>
 
 The most important application areas are:
 
