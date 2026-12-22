@@ -7,6 +7,7 @@
 @import "text";         // headings, images, captions, footnotes, scrollbar
 @import "boxes";        // notes, "See also", details, example papers
 @import "chapter";      // top of a chapter (label, reading time, contents, "At a glance") and previous/next buttons
+@import "image-zoom";   // click a figure to see it large (assets/js/image-zoom.js)
 @import "site-layout";  // sidebar, logo, search bar
 @import "home";         // homepage (index.md)
 @import "pages";        // styles for individual pages (hype bingo)

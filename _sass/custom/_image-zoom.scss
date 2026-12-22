@@ -1,0 +1,117 @@
+// ==============================
+// Enlarged figures (assets/js/image-zoom.js)
+//
+// Figures in the chapters can be clicked to open them large, in a white box that fills the screen.
+// The script adds the class .zoomable to these figures and creates one <dialog class="image-zoom">.
+// ==============================
+
+.main-content img.zoomable {
+	cursor: zoom-in;
+
+	&:focus-visible {
+		outline: 2px solid $qc-copper-dark;
+		outline-offset: 4px;
+	}
+}
+
+.image-zoom {
+	box-sizing: border-box;
+	width: calc(100vw - 1rem);
+	max-width: none;
+	height: calc(100vh - 1rem);
+	height: calc(100dvh - 1rem);  // on phones: the visible height, without the browser's address bar
+	max-height: none;
+	padding: 2.75rem 1rem 1rem;
+	border: 1px solid $qc-line;
+	border-radius: 14px;
+	background: white;
+	overflow: auto;  // only scrolls if a caption is unusually long
+	cursor: zoom-out;
+
+	@include mq(md) {
+		width: calc(100vw - 3rem);
+		height: calc(100vh - 3rem);
+		height: calc(100dvh - 3rem);
+		padding: 3rem 2rem 1.5rem;
+	}
+
+	&::backdrop {
+		background: rgba($qc-ink, 0.65);
+	}
+
+	figure {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		justify-content: center;
+		gap: 1rem;
+		min-height: 100%;
+		margin: 0;
+	}
+
+	// As large as fits, but never larger than the image file itself (so it stays sharp).
+	// The height limit is the screen height minus room for the box's margins and padding and a caption
+	// of up to three lines; it is set on the image itself so the caption stays right below the picture.
+	img {
+		flex: none;
+		margin: 0;  // not the site-wide margin: auto, which would push the caption to the bottom
+		max-width: 100%;
+		max-height: calc(100vh - 10.5rem);
+		max-height: calc(100dvh - 10.5rem);
+
+		@include mq(md) {
+			max-height: calc(100vh - 13rem);
+			max-height: calc(100dvh - 13rem);
+		}
+	}
+
+	figcaption {
+		flex: none;
+		max-width: 50rem;
+		font-family: $body-font-family;
+		font-size: 0.875rem;
+		line-height: 1.5;
+		text-align: center;
+		color: $qc-muted;
+	}
+}
+
+.image-zoom-close {
+	position: absolute;
+	top: 0.5rem;
+	right: 0.75rem;
+	padding: 0 0.5rem;
+	border: 0;
+	border-radius: 8px;
+	background: none;
+	font-size: 2rem;
+	line-height: 1.2;
+	color: $qc-muted;
+	cursor: pointer;
+
+	&:hover {
+		color: $qc-ink;
+	}
+
+	&:focus-visible {
+		outline: 2px solid $qc-copper-dark;
+	}
+}
+
+// No scrolling of the page behind the enlarged figure
+html:has(.image-zoom[open]) {
+	overflow: hidden;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+	.image-zoom[open] {
+		animation: image-zoom-in 0.15s ease-out;
+	}
+}
+
+@keyframes image-zoom-in {
+	from {
+		opacity: 0;
+		transform: scale(0.98);
+	}
+}

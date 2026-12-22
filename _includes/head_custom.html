@@ -5,7 +5,12 @@
      Kramdown outputs inline maths as \( ... \) and display maths as \[ ... \], which MathJax 3 recognises by default. -->
 {% if page.collection != nil %}
     <script id="MathJax-script" async src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-chtml.min.js"></script>
-{% endif %} 
+{% endif %}
+
+<!-- Click a figure in a chapter to see it large (chapter pages only). -->
+{% if page.collection != nil %}
+    <script defer src="/assets/js/image-zoom.js"></script>
+{% endif %}
 
 <!-- GoatCounter is a privacy-concious visitor counter. It does not track any personal data.  -->
 <script data-goatcounter="https://qcfb.goatcounter.com/count"
