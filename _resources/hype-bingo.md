@@ -2,6 +2,7 @@
 layout: default
 title: "Quantum hype bingo"
 nav_order: 3
+date: 2024-08-03
 ---
  
  

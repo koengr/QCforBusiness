@@ -2,6 +2,7 @@
 layout: default
 title: "9. Optimization and AI: What are companies doing today?"
 nav_order: 4
+date: 2026-12-22
 ---
  
  

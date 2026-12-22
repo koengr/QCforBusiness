@@ -2,6 +2,7 @@
 layout: default
 title: "10. Quantum hardware"
 nav_order: 1
+date: 2024-05-27
 ---
  
  

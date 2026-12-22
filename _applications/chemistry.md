@@ -2,6 +2,7 @@
 layout: default
 title: "6. Applications in chemistry and material science"
 nav_order: 1
+date: 2024-05-27
 ---
  
  
