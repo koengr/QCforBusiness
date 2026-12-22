@@ -27,6 +27,13 @@ logo: "/site-img/header-mobile.webp"   # seems bugged - just-the-docs adds untra
 favicon_ico: "/site-img/linaert-atom-favicon.ico"
 locale: en_GB
 
+# Files and folders that should not be published on the website
+# (Jekyll's own defaults, such as Gemfile and vendor/, are always excluded as well)
+exclude:
+  - test/
+  - backups/
+  - README.md
+
 # Extra plugins, mainly for search engine optimization
 plugins:
   - jekyll-seo-tag      # No need to add {% seo %} in head.html when using just-the-docs, it's included by default.
