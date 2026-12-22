@@ -2,7 +2,7 @@
 layout: default
 title: "2. The background: why are we so enthusiastic about quantum?"
 nav_order: 3
-date: 2024-05-27
+date: 2025-02-04
 ---
  
  

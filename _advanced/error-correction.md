@@ -2,7 +2,7 @@
 layout: default
 title: "11. Error correction"
 nav_order: 2
-date: 2025-02-04
+date: 2025-02-07
 ---
  
  

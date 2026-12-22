@@ -2,7 +2,7 @@
 layout: default
 title: "8. Applications of quantum networks"
 nav_order: 3
-date: 2024-05-27
+date: 2025-02-07
 ---
  
  

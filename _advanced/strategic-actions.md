@@ -2,7 +2,7 @@
 layout: default
 title: "12. What steps should your organization take?"
 nav_order: 3
-date: 2024-05-27
+date: 2025-02-07
 ---
  
  

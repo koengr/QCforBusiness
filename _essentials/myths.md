@@ -2,7 +2,7 @@
 layout: default
 title: "5. Four myths about quantum computing"
 nav_order: 6
-date: 2024-08-03
+date: 2025-02-07
 ---
  
  

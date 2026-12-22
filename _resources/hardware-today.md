@@ -2,7 +2,7 @@
 layout: default
 title: "Hardware available today"
 nav_order: 2
-date: 2024-10-02
+date: 2025-02-04
 ---
  
  

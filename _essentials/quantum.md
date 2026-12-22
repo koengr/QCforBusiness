@@ -2,7 +2,7 @@
 layout: default
 title: "1. An introduction to the quantum world"
 nav_order: 2
-date: 2024-05-27
+date: 2025-02-07
 ---
  
  

@@ -2,7 +2,7 @@
 layout: default
 title: "7. The impact on cybersecurity"
 nav_order: 2
-date: 2024-05-27
+date: 2025-02-07
 ---
  
  
