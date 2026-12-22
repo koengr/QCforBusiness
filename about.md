@@ -123,7 +123,14 @@ Or in BibTeX:
 
 This website may contain updates that are not in the printed book. To cite the online version, add the web address and the date you accessed it, for example:
 
-> Groenland, K. (2025). *Introduction to Quantum Computing for Business* (online edition). Retrieved 22 December 2026, from [https://www.introtoquantum.org](https://www.introtoquantum.org)
+> Groenland, K. (2025). *Introduction to Quantum Computing for Business* (online edition). Retrieved <span class="cite-today">[date of access]</span>, from [https://www.introtoquantum.org](https://www.introtoquantum.org)
+
+<script>
+  /* Fill in today's date in the citation example (falls back to "[date of access]" without JavaScript) */
+  document.querySelectorAll(".cite-today").forEach(function (el) {
+    el.textContent = new Date().toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
+  });
+</script>
 
 ## Licence
 
