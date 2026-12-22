@@ -10,11 +10,6 @@ nav_exclude: true
   All styles are in _sass/custom/_home.scss.
 {%- endcomment -%}
 
-# Quantum computing, without the hype
-
-*Introduction to Quantum Computing for Business* contains everything you should know about quantum technologies, without going into tedious technical details.
-{: .home-lead }
-
 <!-- The book in 3D (styles: .book-3d in _home.scss) -->
 <div class="book-3d">
   <div class="book-3d__inner">
@@ -22,10 +17,17 @@ nav_exclude: true
   </div>
 </div>
 
+## Quantum computing, without the hype
+
+*Introduction to Quantum Computing for Business* contains everything you should know about quantum technologies, without going into tedious technical details.
+{: .home-lead }
+
 <div class="home-buttons">
   <a class="home-button" href="{% link _essentials/preface.md %}"><span class="home-button-label">Free, in your browser</span>Start reading →</a>
   <a class="home-button home-button-alt" href="https://www.aup.nl/en/book/9789048568987/introduction-to-quantum-computing-for-business"><span class="home-button-label">Sold globally</span>Order the paperback</a>
 </div>
+
+
 
 <!-- Reviews: two columns on wide screens, one on small screens -->
 <div class="home-reviews">
