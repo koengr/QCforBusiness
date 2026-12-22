@@ -13,6 +13,16 @@
 	border-bottom: none;
 }
 
+// Sidebar links: a darker copper, readable on the cream background; the current page darker still
+.site-nav .nav-list .nav-list-item .nav-list-link {
+	color: $qc-copper-nav;
+
+	&:hover,
+	&.active {
+		color: $qc-copper-dark;
+	}
+}
+
 @include mq(md) {
 
 	// Sidebar: a rounded panel with a shadow that scrolls with the page
