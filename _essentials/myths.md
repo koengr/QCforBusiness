@@ -6,12 +6,13 @@ date: 2025-02-07
 ---
  
  
+{% include chapter-label.html %}
+
 # Four myths about quantum computing
 {: .no_toc }
 
 
-Reading time: 10 minutes
-{: .fs-3 .floatr }
+{% include reading-info.html minutes=10 %}
 
 ### Contents
 {: .no_toc }

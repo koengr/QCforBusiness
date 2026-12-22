@@ -6,12 +6,13 @@ date: 2025-02-07
 ---
  
  
+{% include chapter-label.html %}
+
 # Quantum hardware
 {: .no_toc }
 
 
-Reading time: 7 minutes
-{: .fs-3 .floatr }
+{% include reading-info.html minutes=7 %}
 
 ### Contents
 {: .no_toc }

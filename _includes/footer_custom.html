@@ -1,30 +1,43 @@
+{%- comment -%}
+  Previous / next chapter buttons at the bottom of every chapter (pages in a collection).
+  The order is: part 1 to part 4, each sorted by nav_order. Styles: .chapter-nav in _sass/custom/_chapter.scss.
+{%- endcomment -%}
+{%- if page.collection != nil -%}
 
-  {% if page.collection != nil %}
+  {%- assign part1 = site.essentials | sort: 'nav_order' -%}
+  {%- assign part2 = site.applications | sort: 'nav_order' -%}
+  {%- assign part3 = site.advanced | sort: 'nav_order' -%}
+  {%- assign part4 = site.resources | sort: 'nav_order' -%}
+  {%- assign sorted_pages = part1 | concat: part2 | concat: part3 | concat: part4 -%}
 
-    {% assign part1 = site.essentials | sort: 'nav_order'  %}
-    {% assign part2 = site.applications | sort: 'nav_order'  %}
-    {% assign part3 = site.advanced | sort: 'nav_order'  %}
-    {% assign part4 = site.resources | sort: 'nav_order'  %}
+  {%- for item in sorted_pages -%}
+    {%- if item.url == page.url -%}
+      {%- assign position = forloop.index0 -%}
+      {%- break -%}
+    {%- endif -%}
+  {%- endfor -%}
 
-    {% assign sorted_pages = part1  | concat: part2 | concat:part3 | concat: part4  %}
+  {%- assign next_page = nil -%}
+  {%- assign prev_page = nil -%}
+  {%- if position != nil -%}
+    {%- assign next_index = position | plus: 1 -%}
+    {%- assign next_page = sorted_pages[next_index] -%}
+    {%- if position > 0 -%}
+      {%- comment -%} Guard needed: sorted_pages[-1] would give the last page {%- endcomment -%}
+      {%- assign prev_index = position | minus: 1 -%}
+      {%- assign prev_page = sorted_pages[prev_index] -%}
+    {%- endif -%}
+  {%- endif -%}
 
-    {% for item in sorted_pages %}
-        {% if item == page %}
-            {% assign position = forloop.index0 %}
-            {% break %} 
-        {% endif %}
-    {% endfor %}
+  {%- if prev_page or next_page %}
+<nav class="chapter-nav" aria-label="Previous and next chapter">
+    {%- if prev_page %}
+  <a class="chapter-nav-prev" href="{{ prev_page.url | relative_url }}"><span class="chapter-nav-label">← Previous</span><span class="chapter-nav-title">{{ prev_page.title }}</span></a>
+    {%- endif %}
+    {%- if next_page %}
+  <a class="chapter-nav-next" href="{{ next_page.url | relative_url }}"><span class="chapter-nav-label">Next chapter →</span><span class="chapter-nav-title">{{ next_page.title }}</span></a>
+    {%- endif %}
+</nav>
+  {%- endif -%}
 
-    {% assign next_index = position | plus: 1 %}
-    {% assign next_page = sorted_pages[next_index] %}
-
-
-    {% if next_page %}
-    <div class="footer-next">
-      <h2>Next chapter: </h2>
-      <a href="{{ next_page.url }}" class="btn btn-next"> {{ next_page.title }} → </a>
-    </div>
-    {% endif %} 
-
-  {% endif %}
-
+{%- endif -%}

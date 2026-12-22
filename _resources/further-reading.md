@@ -10,8 +10,7 @@ date: 2026-12-22
 {: .no_toc }
 
 
-Reading time: 5 minutes
-{: .fs-3 .floatr }
+{% include reading-info.html minutes=5 %}
 
 ### Contents
 {: .no_toc }

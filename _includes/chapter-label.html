@@ -1,0 +1,9 @@
+{%- comment -%}
+  "Chapter N" label above a chapter title. Usage: {% include chapter-label.html %}
+  The number comes from the title in the front matter: title: "1. An introduction..." gives "Chapter 1".
+  Pages without a number (Preface, resources) get no label.
+{%- endcomment -%}
+{%- assign chapter_number = page.title | split: "." | first | plus: 0 -%}
+{%- if chapter_number > 0 -%}
+<p class="chapter-label">Chapter {{ chapter_number }}</p>
+{%- endif -%}

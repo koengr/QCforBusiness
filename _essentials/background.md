@@ -6,12 +6,13 @@ date: 2025-02-04
 ---
  
  
+{% include chapter-label.html %}
+
 # The background: Why are we so enthusiastic about quantum technology? 
 {: .no_toc }
 
 
-Reading time: 13 minutes
-{: .fs-3 .floatr }
+{% include reading-info.html minutes=13 %}
 
 ### Contents
 {: .no_toc }

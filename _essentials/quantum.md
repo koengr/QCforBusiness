@@ -6,12 +6,13 @@ date: 2025-02-07
 ---
  
  
+{% include chapter-label.html %}
+
 # An introduction to the quantum world
 {: .no_toc }
 
 
-Reading time: 20 minutes
-{: .fs-3 .floatr }
+{% include reading-info.html minutes=20 %}
 
 ### Contents
 {: .no_toc }

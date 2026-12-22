@@ -6,12 +6,13 @@ date: 2025-02-07
 ---
  
  
+{% include chapter-label.html %}
+
 # Applications of quantum networks
 {: .no_toc }
 
 
-Reading time: 9 minutes
-{: .fs-3 .floatr }
+{% include reading-info.html minutes=9 %}
 
 ### Contents
 {: .no_toc }

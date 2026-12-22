@@ -6,12 +6,13 @@ date: 2026-12-22
 ---
  
  
+{% include chapter-label.html %}
+
 # Optimisation and AI: What are companies doing today? 
 {: .no_toc }
 
 
-Reading time: 20 minutes
-{: .fs-3 .floatr }
+{% include reading-info.html minutes=20 %}
 
 ### Contents
 {: .no_toc }

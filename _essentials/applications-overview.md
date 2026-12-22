@@ -6,12 +6,13 @@ date: 2025-02-07
 ---
  
  
+{% include chapter-label.html %}
+
 # The applications: What problems will we solve with quantum computers?
 {: .no_toc }
 
 
-Reading time: 28 minutes
-{: .fs-3 .floatr }
+{% include reading-info.html minutes=28 %}
 
 ### Contents
 {: .no_toc }

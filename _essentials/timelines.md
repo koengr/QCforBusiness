@@ -6,12 +6,13 @@ date: 2025-02-07
 ---
  
  
+{% include chapter-label.html %}
+
 # Timelines: When can we expect a useful quantum computer?
 {: .no_toc }
 
 
-Reading time: 24 minutes
-{: .fs-3 .floatr }
+{% include reading-info.html minutes=24 %}
 
 ### Contents
 {: .no_toc }

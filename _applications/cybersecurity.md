@@ -6,12 +6,13 @@ date: 2025-02-07
 ---
  
  
+{% include chapter-label.html %}
+
 # The impact on cybersecurity
 {: .no_toc }
 
 
-Reading time: 14 minutes
-{: .fs-3 .floatr }
+{% include reading-info.html minutes=14 %}
 
 ### Contents
 {: .no_toc }
