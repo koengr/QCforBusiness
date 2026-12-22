@@ -1,3 +1,6 @@
+<!-- Start loading the main text font early, so the page doesn't first show a fallback font (see _sass/custom/_fonts.scss). -->
+<link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
+
 <!-- MathJax renders the formulas in the chapters (only loaded on chapter pages, i.e. pages in a collection).
      Kramdown outputs inline maths as \( ... \) and display maths as \[ ... \], which MathJax 3 recognises by default. -->
 {% if page.collection != nil %}
