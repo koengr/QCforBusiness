@@ -14,12 +14,16 @@
 // to one, as soon as there is not enough room.
 // ==============================
 
-.main-content h1:has(+ .home-lead) {
+// Title, intro and the two buttons below the book: centred
+.main-content :is(h1, h2):has(+ .home-lead) {
 	margin-top: 0;
+	text-align: center;
 }
 
 .main-content .home-lead {
-	margin-bottom: 0;
+	max-width: 36rem;  // shorter lines read better when centred
+	margin: 0 auto;
+	text-align: center;
 	font-size: 1.25rem;
 	line-height: 1.5;
 
@@ -35,7 +39,7 @@
 	--cover-color: rgba(28, 104, 162, 0.83);  // back cover
 
 	max-width: 250px;
-	margin: 2.5rem auto 3rem;
+	margin: 3.5rem auto 4.5rem;
 	perspective: 1000px;
 }
 
@@ -85,6 +89,7 @@
 .home-buttons {
 	display: flex;
 	flex-wrap: wrap;
+	justify-content: center;
 	gap: 1rem;
 	margin-top: 2rem;
 }
@@ -92,6 +97,7 @@
 .main-content .home-button {
 	display: inline-flex;
 	flex-direction: column;
+	align-items: center;
 	gap: 3px;
 	min-width: 15rem;  // "Start reading" is a bit wider than "Order the paperback"
 	padding: 1rem 1.625rem;
